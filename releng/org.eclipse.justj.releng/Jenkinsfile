@@ -147,7 +147,8 @@ def java27Adoptium = [
   PUBLISH_LOCATION_PREFIX: "${defaultPrefix}",
   JUSTJ_MANIFEST_URL: "${justjURL}/${defaultPrefix}/27/downloads/latest/justj.manifest",
   JDK_URLS_WINDOWS: '''
-    ''', // https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2+1/OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.0.2_1.zip
+    https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1+4/OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.1_4.zip
+    ''',
   JDK_URLS_WINDOWS_AARCH64: '''
     ''',
   JDK_URLS_MACOS: '''
